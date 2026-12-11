@@ -1,0 +1,37 @@
+{
+  "repository": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+  "license": "MIT",
+  "revision": null,
+  "source": "Copied from an RVC-Project WebUI release; upstream commit not recorded",
+  "files": {
+    "infer/lib/uvr5_pack/lib_v5/nets_61968KB.py": {
+      "sha256": "b5967e45bd646097df9686e0e8c3d0765e8e69a65fa72ed1bb677ea348a172ac",
+      "bytes": 3830
+    },
+    "infer/lib/uvr5_pack/lib_v5/layers_123821KB.py": {
+      "sha256": "e86c257d5c4d81abda799058079186773709d76f9069ee20297e9713a8ffa0f5",
+      "bytes": 3690
+    },
+    "infer/lib/uvr5_pack/lib_v5/spec_utils.py": {
+      "sha256": "e59dd9fd949c4b1a5dcb003be9b7093b86179acb206b57e444e4a5dab796e85b",
+      "bytes": 21376
+    },
+    "infer/lib/uvr5_pack/lib_v5/model_param_init.py": {
+      "sha256": "6fc89590a2fe472170e1ddfdc414d8ecce3ecdea2bcd87dcda3f3371b3c7c868",
+      "bytes": 1674
+    },
+    "infer/lib/uvr5_pack/lib_v5/modelparams/4band_v2.json": {
+      "sha256": "9ba09fe1b8d621665ec49db29cab8cb5c047516f16d2aa8e0aca58f785440035",
+      "bytes": 894
+    },
+    "LICENSE_UVR": {
+      "sha256": "bec61ed1eb9a3748644ddbc50303aa6978e14eeaba46822e59a006c722b52585",
+      "bytes": 1142
+    }
+  },
+  "patches": [],
+  "notes": [
+    "Original UVR modules preserved byte-for-byte; SoundDeck's separate worker uses SciPy FFT centered Hann STFT and overlap-add ISTFT, bounded in-memory processing and weights_only=True, without librosa/Numba JIT computation.",
+    "This legacy UVR set is independent of the newer pinned RVC inference revision in SOURCE.json."
+  ]
+}

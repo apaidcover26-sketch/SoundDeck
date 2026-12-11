@@ -1,0 +1,47 @@
+{
+  "repository": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+  "revision": "81eed5e8f68b6bed1789f682fe78cdd324495afc",
+  "license": "MIT",
+  "files": {
+    "LICENSE": {
+      "sha256": "bec61ed1eb9a3748644ddbc50303aa6978e14eeaba46822e59a006c722b52585",
+      "upstream_sha256": "bec61ed1eb9a3748644ddbc50303aa6978e14eeaba46822e59a006c722b52585"
+    },
+    "infer/hubert.py": {
+      "sha256": "bbfba54d1d83eae3fb634b2909f8f6bf41e6ffe436200ec246867c5c93ebba26",
+      "upstream_sha256": "bbfba54d1d83eae3fb634b2909f8f6bf41e6ffe436200ec246867c5c93ebba26"
+    },
+    "infer/rmvpe.py": {
+      "sha256": "45c8aa1f9e4161b47b108c0fafbd9276de5a98e8ef29b2b8c8011510d40f7095",
+      "upstream_sha256": "074171aec63e4b68f04d8691c62af50a1d99b9bc6dc56c4d6749fad4ba64853a"
+    },
+    "tools/cuda_graph.py": {
+      "sha256": "e3b4ce4fc8a33a3a921e70f78ce6965440c770d79d3ce71fb9f215db3a2db1a2",
+      "upstream_sha256": "e3b4ce4fc8a33a3a921e70f78ce6965440c770d79d3ce71fb9f215db3a2db1a2"
+    },
+    "infer/module/attentions.py": {
+      "sha256": "8820e6047353d99344fc73fbb6c69d85e4f61066fc498982cc895e9577d4519f",
+      "upstream_sha256": "8820e6047353d99344fc73fbb6c69d85e4f61066fc498982cc895e9577d4519f"
+    },
+    "infer/module/commons.py": {
+      "sha256": "132a907eff444907861e63684c04c88ae631d03707470858f7c53f857b0cc5c8",
+      "upstream_sha256": "132a907eff444907861e63684c04c88ae631d03707470858f7c53f857b0cc5c8"
+    },
+    "infer/module/models.py": {
+      "sha256": "769615b8dbed4775c8083881663a79c0e5ec0b662dd5f0c0a1bc3ccdd9827e99",
+      "upstream_sha256": "769615b8dbed4775c8083881663a79c0e5ec0b662dd5f0c0a1bc3ccdd9827e99"
+    },
+    "infer/module/modules.py": {
+      "sha256": "b1aa77b0921468a61492fa89ed1f1212cd22fee3caa551befe44d8ab359fd2f1",
+      "upstream_sha256": "b1aa77b0921468a61492fa89ed1f1212cd22fee3caa551befe44d8ab359fd2f1"
+    },
+    "infer/module/transforms.py": {
+      "sha256": "fb0d3320adf32ca0eaa44dd56e8922927f77ec3dd45c775e10c3da1704072c6a",
+      "upstream_sha256": "fb0d3320adf32ca0eaa44dd56e8922927f77ec3dd45c775e10c3da1704072c6a"
+    }
+  },
+  "patches": [
+    "infer/rmvpe.py: enforce torch.load(weights_only=True)",
+    "infer/rmvpe.py: accept explicit device and validated state_dict without importing WebUI configs"
+  ]
+}

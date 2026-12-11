@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+build/
+dist/
+*.spec
+
+# Large runtimes and model files are not part of the repository
+rvc-runtime/
+rvc-assets/
+rvc-venv/
+models/
+*.pth
+*.pt
+*.index
+*.onnx
+*.bin
+
+# Local C++/ONNX experiment (not used by the app)
+native/
+sounddeck/rvc_onnx_export.py
